@@ -1,0 +1,28 @@
+body{
+    background-color: sandybrown ;
+}
+
+h1{
+    text-align: center;
+    text-decoration:solid;
+}
+
+#container {
+    text-align: center;
+}
+
+#Flipresult{
+    margin-top: 20px;
+    text-align:center;
+    font-size: 35px;
+}
+
+.head_img{
+    width: 200px ;
+    height: auto;
+}
+
+.tail_img{
+    width: 200px;
+    height: auto;
+}
